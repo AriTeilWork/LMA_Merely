@@ -20,6 +20,10 @@ C# · .NET 9 · .NET MAUI · SQLite · Markdig · Open-Meteo
 
 The project targets Android, iOS, Mac Catalyst and Windows. The repository includes a build workflow for Windows and Android; the target list is not a guarantee that every platform has been tested.
 
+## Build status
+
+The current [Windows and Android CI build](https://github.com/AriTeilWork/LMA_Merely/actions) fails during dependency restore. The branch targets .NET 9, while the hosted runner selected .NET 11; the log also reports an unresolved version for `Microsoft.Maui.Controls`. The MAUI toolchain and package configuration need updating before a successful build can be claimed.
+
 ## Build and run
 
 Install the .NET 9 SDK and the MAUI tools for your target platform. On Windows, the .NET MAUI workload in Visual Studio supplies the desktop and Android tooling.
