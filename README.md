@@ -1,20 +1,61 @@
+# Merely
+
+A personal .NET MAUI application for writing Markdown notes and checking the weather.
+
 ![Merely](https://github.com/user-attachments/assets/59166bcc-faaf-4f10-a179-6f53fdb7d312)
 
-# Merely (v1.0.0) 
+**Status:** in development. The current code includes a Markdown editor, a local notes board and a weather screen. The broader life-management features are planned separately.
 
-**Your intelligent life management assistant**
+## Current features
 
-Merely is software that combines convenient productivity and planning tools designed to simplify your daily life.
+- Write Markdown with formatting shortcuts and an HTML preview.
+- Save, open and rename Markdown files, with a Windows folder picker for Save As.
+- Keep a local notes index in SQLite and browse saved notes.
+- Request location permission and retrieve a forecast from Open-Meteo.
+- Display current weather and daily forecasts, with refresh and error handling.
 
-## Key Features
-![LMAfunctions](https://github.com/user-attachments/assets/da2d5e17-ae85-4096-893c-91c183c1eaca)
+## Technology
 
+C# · .NET 9 · .NET MAUI · SQLite · Markdig · Open-Meteo
 
-* 📝 **Planner Node** – manage tasks and plan your day efficiently.
-* 🤖 **AI Node** – voice assistant for interactive engagement.
-* ⏱ **Work/Rest Timer** – Pomodoro method and other modes.
-* 📒 **Notes** – quickly save ideas and reminders.
-* ☀️ **Automatic Weather Forecast** – integration for your region.
+The project targets Android, iOS, Mac Catalyst and Windows. The repository includes a build workflow for Windows and Android; the target list is not a guarantee that every platform has been tested.
+
+## Build and run
+
+Install the .NET 9 SDK and the MAUI tools for your target platform. On Windows, the .NET MAUI workload in Visual Studio supplies the desktop and Android tooling.
+
+Clone the project:
+
+```sh
+git clone https://github.com/AriTeilWork/LMA_Merely.git
+cd LMA_Merely
+```
+
+Build the Windows target from PowerShell:
+
+```powershell
+dotnet build MerelyApp/MerelyApp.csproj -f net9.0-windows10.0.19041.0 -p:TargetFrameworks=net9.0-windows10.0.19041.0
+```
+
+Open `MerelyApp.sln` in Visual Studio to select a Windows or Android device and run the app. Weather requests need an internet connection; location-based forecasts need location permission.
+
+## Source layout
+
+| Path | Responsibility |
+| --- | --- |
+| `MerelyApp/MainPage.xaml` and code-behind | Markdown editor, preview and file actions |
+| `MerelyApp/NotesBoardPage.xaml` and code-behind | Saved notes interface |
+| `MerelyApp/Data/` | Note model and asynchronous SQLite storage |
+| `MerelyApp/WeatherPage.xaml` and code-behind | Weather interface and location handling |
+| `MerelyApp/Services/` | Weather requests and response parsing |
+| `MerelyApp/Utils/` | Formatting and file-name helpers |
+
+## Roadmap
+
+- Task planning and work/rest timers.
+- Voice and text assistant interactions.
+
+These are planned features and are not presented as complete in the current version.
 
 ## About the Project
 
@@ -34,23 +75,3 @@ For questions, suggestions, or commercial inquiries:
 
 * **GitHub:** [https://github.com/AriTeilWork](https://github.com/AriTeilWork)
 * **Email:** [AriTeilWork@outlook.com](mailto:AriTeilWork@outlook.com)
-
-<!-- Changelog -->
-<!--
-### v1.0.0 (2025-10-06, Planned Features)
-
-This tag marks the initial project specification and the feature set planned for the first stable release of Merely. All items listed below are targeted for implementation within the v1.0.0 cycle.
-
-#### 🚀 Task Management & AI
-- **Planner Node**: Implement full CRUD (Create, Read, Update, Delete) operations for task management, with task board organization by status (In Progress, Completed) and basic labeling functionality.
-- **AI Node**: Add support for voice and text-based interaction to process user commands related to task management.
-
-#### ⏱ Time & Notes
-- **Time Management Node**: Enable setting task start and end dates/times, including deadlines for tasks.
-- **Work/Rest Timer**: Implement a timer for tracking work duration and managing work/rest intervals, including support for the Pomodoro technique.
-- **Notes Node**: Add functionality for storing text and audio notes for ideas and reminders.
-
-#### 🌐 Integration & Documentation
-- **Weather Node**: Integrate with geolocation services to automatically request and display weather forecasts, with the option to attach weather data to tasks.
-- **Project Setup**: Complete initial project setup, including Git repository configuration and the inclusion of the Merely License 1.0.0 with international governing law (private international law/conflict of laws).
--->
