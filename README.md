@@ -22,11 +22,11 @@ The project targets Android, iOS, Mac Catalyst and Windows. The repository inclu
 
 ## Build status
 
-The current [Windows and Android CI build](https://github.com/AriTeilWork/LMA_Merely/actions) fails during dependency restore. The branch targets .NET 9, while the hosted runner selected .NET 11; the log also reports an unresolved version for `Microsoft.Maui.Controls`. The MAUI toolchain and package configuration need updating before a successful build can be claimed.
+GitHub Actions uses the SDK pinned in `global.json` and restores and builds the Windows and Android targets separately. [Windows and Android CI runs](https://github.com/AriTeilWork/LMA_Merely/actions/workflows/maui-ci.yml)
 
 ## Build and run
 
-Install the .NET 9 SDK and the MAUI tools for your target platform. On Windows, the .NET MAUI workload in Visual Studio supplies the desktop and Android tooling.
+Install the .NET 9 SDK specified in [`global.json`](global.json) and the MAUI tools for your target platform. On Windows, the .NET MAUI workload in Visual Studio supplies the desktop and Android tooling.
 
 Clone the project:
 
