@@ -1,10 +1,10 @@
 # Merely
 
+> **Development is paused** while the move to a new technology stack is being planned.
+
 A personal .NET MAUI application for writing Markdown notes and checking the weather.
 
 ![Merely](https://github.com/user-attachments/assets/59166bcc-faaf-4f10-a179-6f53fdb7d312)
-
-**Status:** in development. The current code includes a Markdown editor, a local notes board and a weather screen. The broader life-management features are planned separately.
 
 ## Current features
 
@@ -54,28 +54,20 @@ Open `MerelyApp.sln` in Visual Studio to select a Windows or Android device and 
 | `MerelyApp/Services/` | Weather requests and response parsing |
 | `MerelyApp/Utils/` | Formatting and file-name helpers |
 
-## Roadmap
+## Future ideas
 
 - Task planning and work/rest timers.
 - Voice and text assistant interactions.
 
-These are planned features and are not presented as complete in the current version.
-
-## About the Project
-
-Merely is developed by **Yevhenii Nazarov**. All rights to the software belong to the author.
-
 ## License
 
-The software is distributed under the **Merely License 1.0.0**. The full license text is available in the LICENSE file.
+Merely's source code is available under the [MIT License](LICENSE). Copyright © 2025 Yevhenii Nazarov.
 
-**Author:** Yevhenii Nazarov ([GitHub](https://github.com/AriTeilWork))
-**Commercial Use:** Commercial use of the software is only allowed with written permission from the author. For commercial inquiries, contact: [AriTeilWork@outlook.com](mailto:AriTeilWork@outlook.com).
-**Derivative Projects:** Derivative projects created by the author may be closed-source (proprietary) and are not required to be open access.
+The bundled Open Sans fonts are available under the [Apache License 2.0](MerelyApp/Resources/Raw/OpenSans-LICENSE.txt).
 
 ## Contact
 
-For questions, suggestions, or commercial inquiries:
+For questions or suggestions, contact Yevhenii Nazarov.
 
 * **GitHub:** [https://github.com/AriTeilWork](https://github.com/AriTeilWork)
 * **Email:** [AriTeilWork@outlook.com](mailto:AriTeilWork@outlook.com)
